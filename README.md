@@ -14,7 +14,7 @@
 
 ### 🛠️ Languages and Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,androidstudio,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,c,vscode,git,github" />
 </p>
 
 ---
